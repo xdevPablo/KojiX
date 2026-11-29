@@ -1,7 +1,6 @@
 <p align="center">
   <img src="assets/logo.png" width="500"/>
   <br/>
-<h1 align="center">KojiX</h1>
 <p align="center">
   Autonomous Cyber Threat Intelligence Engine  
 </p>
